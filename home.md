@@ -1,3 +1,5 @@
+![](https://github.com/CloudNative-OracleAPAC/CEC-QuickStartKit/blob/master/Resources/Images/ScreenShot.png?raw=true)
+
 # Welcome to the CEC-QuickStartKit wiki!
 
 > Intro text...
