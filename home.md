@@ -1,4 +1,12 @@
-Welcome to the CEC-QuickStartKit wiki!
+# Welcome to the CEC-QuickStartKit wiki!
+
+> Intro text...
+
+`If { x }
+Else { y };
+`
+
+**Intro text...**
 
 # Instruction Videos
 Below a list of instruction video's
