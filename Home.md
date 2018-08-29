@@ -22,3 +22,5 @@ Below a list of instruction video's
 * [Creating Static Sites.mp4](https://github.com/CloudNative-OracleAPAC/CEC-QuickStartKit/blob/master/Resources/Video%20Tutorials/Creating%20Static%20Sites.mp4)
 
 * [Smart Content.mp4](https://github.com/CloudNative-OracleAPAC/CEC-QuickStartKit/blob/master/Resources/Video%20Tutorials/Smart%20Content.mp4)
+
+* 
